@@ -1,8 +1,14 @@
 import "./App.css";
 import StepForm from "./components/StepForm/StepForm";
+import UserList from "./components/UserList";
 
 function App() {
-  return <StepForm />;
+  return (
+    <>
+      <UserList />
+      {/* <StepForm /> */}
+    </>
+  );
 }
 
 export default App;
